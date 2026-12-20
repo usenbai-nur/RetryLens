@@ -1,0 +1,17 @@
+# Local working data
+.env
+.env.*
+*.log
+*.sqlite*
+*.db
+*.test
+*.exe
+__pycache__/
+*.pyc
+private/
+raw-logs/
+*.docx
+*.pdf
+.vscode/
+.idea/
+.DS_Store

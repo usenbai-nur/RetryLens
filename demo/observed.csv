@@ -1,0 +1,13 @@
+seed,execution_order,TestAddItem,TestEmptyCart,TestSubtotal
+1,TestAddItem > TestSubtotal > TestEmptyCart,pass,fail,pass
+2,TestEmptyCart > TestSubtotal > TestAddItem,pass,pass,pass
+3,TestAddItem > TestEmptyCart > TestSubtotal,pass,fail,pass
+4,TestEmptyCart > TestSubtotal > TestAddItem,pass,pass,pass
+5,TestAddItem > TestEmptyCart > TestSubtotal,pass,fail,pass
+6,TestAddItem > TestSubtotal > TestEmptyCart,pass,fail,pass
+7,TestEmptyCart > TestAddItem > TestSubtotal,pass,pass,pass
+8,TestAddItem > TestSubtotal > TestEmptyCart,pass,fail,pass
+9,TestEmptyCart > TestSubtotal > TestAddItem,pass,pass,pass
+10,TestSubtotal > TestAddItem > TestEmptyCart,pass,fail,pass
+11,TestSubtotal > TestEmptyCart > TestAddItem,pass,pass,pass
+12,TestSubtotal > TestAddItem > TestEmptyCart,pass,fail,pass
