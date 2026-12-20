@@ -1,0 +1,1 @@
+used chat gpt for choosing the topic and makeing report more presentable. i didnt saved the prompt cause it was long time before and i lost it in too big chats. the prompt was approximately like this: "find actual problems in coding". after i picked this topic and worked on him. then, after the realizing some parts, i asked him to do presentable readme.
