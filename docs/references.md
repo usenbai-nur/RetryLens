@@ -30,10 +30,6 @@ Online sources accessed 20 December 2026.
 
 [14] GitHub, “Re-running workflows and jobs,” GitHub Docs. <https://docs.github.com/en/actions/how-tos/manage-workflow-runs/re-run-workflows-and-jobs>
 
-[15] flakestat, “How to find flaky tests in go test (Go).” <https://flakestat.com/flaky-tests/go/>
-
-[16] flakestat, “Find flaky tests in any language,” scoring and commit context. <https://flakestat.com/>
-
 [17] SQLite, “Appropriate uses for SQLite.” <https://sqlite.org/whentouse.html>
 
 [18] The Go Authors, “Package template,” HTML output and contextual escaping. <https://pkg.go.dev/html/template>
